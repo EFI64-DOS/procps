@@ -1,0 +1,49 @@
+menuconfig PROCPS
+    bool "procps-ng and Linux musl loader"
+    default y if !MINIMAL
+
+if PROCPS
+config PROCPS_CURSES_OPTIONS
+    string "Additional ncurses configure options for procps"
+    help
+      Extra target arguments for the ncurses instance linked with top and watch.
+config APP_PS
+    bool "ps"
+    default y
+config APP_FREE
+    bool "free"
+    default y
+config APP_UPTIME
+    bool "uptime"
+    default y
+config APP_PGREP
+    bool "pgrep"
+    default y
+config APP_PKILL
+    bool "pkill"
+    default y
+config APP_PIDOF
+    bool "pidof"
+    default y
+config APP_VMSTAT
+    bool "vmstat"
+    default y
+config APP_KILL
+    bool "kill"
+    default y
+config APP_TLOAD
+    bool "tload"
+    default y
+config APP_TOP
+    bool "top"
+    default y
+config APP_WATCH
+    bool "watch"
+    default y
+config APP_PWDX
+    bool "pwdx"
+    default y
+config APP_PMAP
+    bool "pmap"
+    default y
+endif
